@@ -1,0 +1,7 @@
+node_modules/
+data/*.db
+data/*.db-*
+.env
+.vitalvolt-runtime/
+firmware/.pio/
+firmware/include/vitalvolt_config.h
